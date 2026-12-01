@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/mcp` v0.1.1. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/mcp. Published 2026-11-25 with provenance https://www.npmjs.com/package/@arki/mcp/v/0.1.1#provenance.
+Read-only mirror of `@arki/mcp` v0.1.2. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/mcp. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/mcp/v/0.1.2#provenance.
 
 # @arki/mcp
 
